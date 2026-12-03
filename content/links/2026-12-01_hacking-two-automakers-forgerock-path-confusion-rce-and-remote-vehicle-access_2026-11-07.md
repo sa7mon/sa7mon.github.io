@@ -5,7 +5,7 @@ date: 2026-12-01T11:59:31Z
 site: samcurry.net
 params:
     pub_date: 2026-11-07
-link_tags: appsec,openidm, Apache Felix
+link_tags: [appsec,openidm,felix]
 formats: [article]
 ---
 https://samcurry.net/forgerock
