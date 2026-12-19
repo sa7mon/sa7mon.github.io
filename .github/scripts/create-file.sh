@@ -26,9 +26,38 @@ done
 hugo new links/$slug.md
 export FILE="content/links/$slug.md"
 export SITE=$(echo $url | awk -F/ '{print $3}')
+
+# Properly format tags as a YAML array with quoted values
+format_tags() {
+    local raw="$1"
+    if [ -z "$raw" ]; then
+        echo "[]"
+        return
+    fi
+    
+    # Split by comma, trim whitespace, quote each tag, and join
+    IFS=',' read -ra tags_array <<< "$raw"
+    formatted=""
+    for tag in "${tags_array[@]}"; do
+        tag=$(echo "$tag" | xargs)  # trim leading/trailing whitespace
+        if [ -n "$tag" ]; then
+            if [ "$formatted" = "" ]; then
+                formatted="\"${tag}\""
+            else
+                formatted="${formatted}, \"${tag}\""
+            fi
+        fi
+    done
+    
+    echo "[${formatted}]"
+}
+
+export TAGS_ARRAY=$(format_tags "$tags")
+
 sed -i -E "s/title: .+$/title: \"$title\"/" $FILE
 sed -i -E "s/site: $/site: $SITE/" $FILE
-sed -i -E "s/link_tags: .+$/link_tags: $tags/" $FILE
+sed -i -E "s/link_tags: .+$/link_tags: ${TAGS_ARRAY}/" $FILE
 sed -i -E "s/formats: .+$/formats: $format/" $FILE
+
 printf "\n$url\n$desc" >> $FILE
 cat $FILE
