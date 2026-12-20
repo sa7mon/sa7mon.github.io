@@ -42,7 +42,7 @@ menu:
     - identifier: talks
       name: Talks
       url: /talks/
-      weight: 51
+      weight: 60
     - identifier: posts
       name: Posts
       url: /posts/
