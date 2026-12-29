@@ -1,0 +1,21 @@
+{{- /* Renders a list of books from data/books.yaml. Usage: {{< books
+"nonfiction" >}} */ -}} {{- $books := index hugo.Data.books (.Get 0) -}}
+<!-- <ul class="books"> -->
+{{- range $books }}
+<!-- <li> -->
+<!-- <br /> -->
+<span>
+  {{- if .url }}<a href="{{ .url }}">{{ .title }}</a>{{ else }}<em
+    >{{ .title }}</em
+  >{{ end }} {{- with .subtitle }}: {{ . }}{{ end }}
+  <br />
+  {{- with .authors }} <strong>{{ delimit . ", " }}</strong>{{ end }} {{- with
+  .tags }}
+  <span class="tags">[{{ delimit . ", " }}]</span>
+  {{- end }}
+</span>
+<br />
+<br />
+<!-- </li> -->
+{{- end }}
+<!-- </ul> -->
