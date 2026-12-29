@@ -1,0 +1,147 @@
+# Book list rendered on /books/ by the `books` shortcode.
+# Fields: title (required), subtitle, authors (list), url, tags (list)
+
+nonfiction:
+  - title: American Kingpin
+    url: https://app.thestorygraph.com/books/48618c79-79c5-4d4c-96e9-a813baf6fcf8
+    subtitle: The Epic Hunt for the Criminal Mastermind Behind the Silk Road
+    authors: [Nick Bilton]
+    tags: [cybercrime, cryptocurrency, darknet]
+  - title: Breakneck
+    url: https://app.thestorygraph.com/books/a135612c-4530-48af-96a7-80877cccc3d3
+    subtitle: China's Quest to Engineer the Future
+    authors: [Dan Wang]
+    tags: [economics, politics, history]
+  - title: "CTRL+ALT+CHAOS"
+    url: https://app.thestorygraph.com/books/cd7f6030-3e84-4d92-afb2-5bb29ef927dc
+    subtitle: How Teenage Hackers Hijack the Internet
+    authors: [Joe Tidy]
+    tags: [cybercrime, internet culture]
+  - title: The Cuckoo's Egg
+    url: https://app.thestorygraph.com/books/a3f75ab8-0f7d-4469-a6bd-c6b672608b98
+    authors: [Cliff Stoll]
+    tags: [hacking, memoir, espionage]
+  - title: Dark Wire
+    url: https://app.thestorygraph.com/books/67aba530-ae33-4c93-9cd1-a7d002d40fbb
+    subtitle: The Incredible True Story of the Largest Sting Operation Ever
+    authors: [Joseph Cox]
+    tags: [organized crime, surveillance]
+  - title: The Lazarus Heist
+    url: https://app.thestorygraph.com/books/2c584727-b73b-4da2-802e-754646c54337
+    subtitle: "From Hollywood to High Finance: Inside North Korea's Global Cyber War"
+    authors: [Geoff White]
+    tags: [finance, money laundering, cybercrime]
+  - title: The Mastermind
+    url: https://app.thestorygraph.com/books/80b26e71-3f51-4359-86e6-46b5ee43eb34
+    subtitle: Drugs. Empire. Murder. Betrayal.
+    authors: [Evan Ratliff]
+    tags: [organized crime, biography, money laundering]
+  - title: Moneyland
+    url: https://app.thestorygraph.com/books/3dce85ef-f929-4e42-bd11-2ea427193136
+    subtitle: Why Thieves and Crooks Now Rule the World and How To Take It Back
+    authors: [Oliver Bullough]
+    tags: [money laundering, economics, politics]
+  - title: Permanent Record
+    url: https://app.thestorygraph.com/books/b1936305-2338-497a-8645-dc7568baa860
+    authors: [Edward Snowden]
+    tags: [surveillance, privacy, memoir, whistleblowing]
+  - title: The Ransomware Hunting Team
+    url: https://app.thestorygraph.com/books/a5ce09e3-983a-451f-91c5-fb5ea0d326ff
+    subtitle: A Band of Misfits' Improbable Crusade to Save the World from Cybercrime
+    authors: [Renee Dudley, Daniel Golden]
+    tags: [ransomware, cybercrime, biography]
+  - title: README.txt
+    url: https://app.thestorygraph.com/books/f3221984-bab7-4f27-b0f1-60b574ea7984
+    authors: [Chelsea Manning]
+    tags: [whistleblowing, military, memoir, lgbtq+]
+  - title: Rinsed
+    url: https://app.thestorygraph.com/books/d483cee4-cc6b-4a97-9f55-ef5c9a98c2c2
+    subtitle: "From Cartels to Crypto: How the Tech Industry Washes Money for the World's Deadliest Crooks"
+    authors: [Geoff White]
+    tags: [money laundering, cryptocurrency, organized crime]
+  - title: Sandworm
+    url: https://app.thestorygraph.com/books/e1bd541b-296c-4112-baab-d445a67427a9
+    subtitle: A New Era of Cyberwar and the Hunt for the Kremlin's Most Dangerous Hackers
+    authors: [Andy Greenberg]
+    tags: [cyberwar, russia, politics]
+  - title: Say Nothing
+    url: https://app.thestorygraph.com/books/257bf05c-cbb3-4a21-96c8-092fe12f9161
+    subtitle: A True Story of Murder and Memory in Northern Ireland
+    authors: [Patrick Radden Keefe]
+    tags: [politics, history]
+  - title: Spam Nation
+    url: https://app.thestorygraph.com/books/9b270bb8-c8f7-42a9-acd0-ef56dd5ea851
+    subtitle: The Inside Story of Organized Cybercrime — from Global Epidemic to Your Front Door
+    authors: [Brian Krebs]
+    tags: [cybercrime, russia]
+  - title: This Machine Kills Secrets
+    url: https://app.thestorygraph.com/books/5df03fd7-f1d2-4eb5-a773-6c9948d22a71
+    subtitle: How WikiLeakers, Cypherpunks, and Hacktivists Aim to Free the World's Information
+    authors: [Andy Greenberg]
+    tags: [whistleblowing, hacktivism]
+  - title: Tracers in the Dark
+    url: https://app.thestorygraph.com/books/fc1d9111-27f5-466e-8a73-f7448e675d05
+    subtitle: The Global Hunt for the Crime Lords of Cryptocurrency
+    authors: [Andy Greenberg]
+    tags: [cryptocurrency, darknet, money laundering]
+  - title: Where Wizards Stay Up Late
+    url: https://app.thestorygraph.com/books/6320969b-b402-4fa0-ae52-b8df06c0e05e
+    subtitle: The Origins of the Internet
+    authors: [Katie Hafner, Matthew Lyon]
+    tags: [history, computer science]
+  - title: We Are Bellingcat
+    url: https://app.thestorygraph.com/books/1cf7ad23-8366-423b-9050-a23f29a6fc78
+    subtitle: Global Crime, Online Sleuths, and the Bold Future of News
+    authors: [Eliot Higgins]
+    tags: [osint, journalism, memoir]
+  - title: We Are Anonymous
+    subtitle: Inside the Hacker World of LulzSec, Anonymous, and the Global Cyber Insurgency
+    url: https://app.thestorygraph.com/books/b4168518-c279-4750-9c07-c60dea729c3f
+    authors: [Parmy Olson]
+    tags: [hacktivism, biography]
+  - title: Steve Jobs
+    url: https://app.thestorygraph.com/books/3ee5acf3-10fd-4007-b4b6-f85b4e6fc084
+    authors: [Walter Isaacson]
+    tags: [biography, business]
+  - title: Playing Dead
+    subtitle: A Journey Through the World of Death Fraud
+    url: https://app.thestorygraph.com/books/876ea206-f2b5-4762-b5de-2fa9a9702af1
+    authors: [Elizabeth Greenwood]
+    tags: [fraud]
+  - title: Click Here to Kill Everybody
+    subtitle: Security and Survival in a Hyper-connected World
+    url: https://app.thestorygraph.com/books/e5c5dc42-ccd8-4ddf-9abb-25819f8bff57
+    authors: [Bruce Schneier]
+    tags: [politics, cybersecurity policy]
+  - title: Easy Money
+    subtitle: Cryptocurrency, Casino Capitalism, and the Golden Age of Fraud
+    url: https://app.thestorygraph.com/books/2d082b98-cec7-4d05-af50-b7788f0e20a1
+    authors: [Ben McKenzie]
+    tags: [cryptocurrency, fraud, finance]
+  - title: Your Face Belongs to Us
+    subtitle: A Secretive Startup's Quest to End Privacy As We Know It
+    url: https://app.thestorygraph.com/books/29502c96-b8a1-4040-84a4-18372b1811ef
+    authors: [Kashmir Hill]
+    tags: [ai, privacy, surveillance]
+
+fiction:
+  - title: Do Androids Dream of Electric Sheep?
+    url: https://app.thestorygraph.com/books/ae24ade1-d186-4369-a9de-661273ae58cd
+    authors: [Philip K. Dick]
+    tags: [dystopia, ai, cyberpunk]
+  - title: Snow Crash
+    url: https://app.thestorygraph.com/books/c56c076f-deb8-4258-a1f2-381218bc9364
+    authors: [Neal Stephenson]
+    tags: [cyberpunk, metaverse, linguistics]
+  - title: Neuromancer
+    url: https://app.thestorygraph.com/books/0a2e6342-d2a0-45ab-b3e2-364747f6546b
+    authors: [William Gibson]
+    tags: [cyberpunk, ai, hacking]
+  - title: Daemon
+    url: https://app.thestorygraph.com/books/e7ae91a7-13fb-4e2d-a340-2bbcbf0d059b
+    authors: [Daniel Suarez]
+    tags: [ai, hacking]
+  - title: Walkaway
+    url: https://app.thestorygraph.com/books/21eabcc5-5af8-4e97-8430-a8263a627c6c
+    authors: [Cory Doctorow]
+    tags: [solarpunk, utopia]
